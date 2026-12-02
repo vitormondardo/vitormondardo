@@ -45,13 +45,15 @@ Especialista em unir o mundo do **Desenvolvimento Full Stack** com a inteligênc
 
 * 🎓 **Bacharelado em Sistemas de Informação**
 * 🛠️ **Arquiteturas de Software, Automações Inteligentes (Agentes IA) e stacks para Cloud**
+* ☁️ **Cloud Azure:** atuo com **Azure Entra ID** (gestão de identidades e acessos), **Azure DevOps** e **SSO**, além de outros serviços cloud da plataforma Azure.
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** Tentando a minha própria startup! 😄 A ideia é simples: ajudar pequenos empreendedores a largar a planilha e o trabalho repetitivo, com sistemas sob medida, automações e chatbots com IA que fazem o trampo chato por eles.
 * 💼 **Experiência — Desenvolvedor de Software e Analista de Dados:** atuo no desenvolvimento Full Stack de uma plataforma de atendimento via **WhatsApp** (Meta Cloud API) que centraliza tickets, agenda de técnicos, peças e notificações em tempo real. Back-end em **Node.js, TypeScript e NestJS** (monolito modular com **Clean Architecture** e bounded contexts), **PostgreSQL** com TypeORM e **RabbitMQ** para mensageria assíncrona; front-end em **React + Vite**; ambiente containerizado com **Docker**; decisões de arquitetura documentadas em ADRs.
   * **Back-end:** Node.js, TypeScript, NestJS, TypeORM, Clean Architecture, mensageria com RabbitMQ
   * **Front-end:** React, Vite, Next.js
   * **Dados:** PostgreSQL, Python, Pandas, Scikit-Learn
-  * **Cloud & Infra:** Oracle Cloud, Azure, Terraform, Docker
-  * **CI/CD & Versionamento:** Git, GitHub, GitHub Actions (lint, typecheck, testes e build)
+  * **Cloud & Infra:** Azure, Oracle Cloud, Terraform, Docker
+  * **Azure & Identidade:** Azure Entra ID, SSO (Single Sign-On), Azure DevOps e serviços cloud Azure
+  * **CI/CD & Versionamento:** Git, GitHub, GitHub Actions (lint, typecheck, testes e build), Azure DevOps
   * **IA & Automação:** Claude, OpenAI Codex, Ollama, Prompt Engineering, Agentes IA
 
 ---
@@ -104,6 +106,12 @@ Especialista em unir o mundo do **Desenvolvimento Full Stack** com a inteligênc
       <p align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
         <img src="https://img.shields.io/badge/-Oracle-1D232A?style=for-the-badge&logo=oracle&logoColor=F80000" height="48" alt="Oracle Cloud" style="border-radius: 10px;">
         <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure">
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Azure%20Entra%20ID-0078D4?style=for-the-badge&logo=microsoftentraid&logoColor=white" alt="Azure Entra ID">
+        <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps">
+        <img src="https://img.shields.io/badge/SSO-Single%20Sign--On-5E5E5E?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="SSO">
+        <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure">
       </p>
     </td>
   </tr>
