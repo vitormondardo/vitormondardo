@@ -45,6 +45,7 @@ Especialista em unir o mundo do **Desenvolvimento Full Stack** com a inteligênc
 
 * 🎓 **Bacharelado em Sistemas de Informação**
 * 🛠️ **Arquiteturas de Software, Automações Inteligentes (Agentes IA) e stacks para Cloud**
+* 🌩️ **Oracle Cloud (OCI):** experiência na criação e configuração de infraestrutura em **OCI**: redes virtuais (**VCN**), **subnets** públicas e privadas, **VMs (Compute)**, **NSGs** (Network Security Groups) e regras de **firewall**, entre outros recursos.
 * ☁️ **Cloud Azure:** atuo com **Azure Entra ID** (gestão de identidades e acessos), **Azure DevOps** e **SSO**, além de outros serviços cloud da plataforma Azure.
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** Tentando a minha própria startup! 😄 A ideia é simples: ajudar pequenos empreendedores a largar a planilha e o trabalho repetitivo, com sistemas sob medida, automações e chatbots com IA que fazem o trampo chato por eles.
 * 💼 **Experiência — Desenvolvedor de Software e Analista de Dados:** atuo no desenvolvimento Full Stack de uma plataforma de atendimento via **WhatsApp** (Meta Cloud API) que centraliza tickets, agenda de técnicos, peças e notificações em tempo real. Back-end em **Node.js, TypeScript e NestJS** (monolito modular com **Clean Architecture** e bounded contexts), **PostgreSQL** com TypeORM e **RabbitMQ** para mensageria assíncrona; front-end em **React + Vite**; ambiente containerizado com **Docker**; decisões de arquitetura documentadas em ADRs.
@@ -52,6 +53,7 @@ Especialista em unir o mundo do **Desenvolvimento Full Stack** com a inteligênc
   * **Front-end:** React, Vite, Next.js
   * **Dados:** PostgreSQL, Python, Pandas, Scikit-Learn
   * **Cloud & Infra:** Azure, Oracle Cloud, Terraform, Docker
+  * **Oracle Cloud (OCI):** VCN, Subnets, VMs (Compute), NSG, Firewall / Security Lists e demais recursos de rede e infraestrutura
   * **Azure & Identidade:** Azure Entra ID, SSO (Single Sign-On), Azure DevOps e serviços cloud Azure
   * **CI/CD & Versionamento:** Git, GitHub, GitHub Actions (lint, typecheck, testes e build), Azure DevOps
   * **IA & Automação:** Claude, OpenAI Codex, Ollama, Prompt Engineering, Agentes IA
@@ -112,6 +114,11 @@ Especialista em unir o mundo do **Desenvolvimento Full Stack** com a inteligênc
         <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps">
         <img src="https://img.shields.io/badge/SSO-Single%20Sign--On-5E5E5E?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="SSO">
         <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure">
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/OCI-VCN%20%26%20Subnets-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI VCN e Subnets">
+        <img src="https://img.shields.io/badge/OCI-Compute%20VMs-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI Compute VMs">
+        <img src="https://img.shields.io/badge/OCI-NSG%20%26%20Firewall-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI NSG e Firewall">
       </p>
     </td>
   </tr>
