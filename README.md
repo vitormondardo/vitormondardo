@@ -49,7 +49,6 @@ My day-to-day work is software engineering and full stack development: APIs, web
 
 I'm currently expanding into **AI Engineering**: LLM integrations, RAG, agents, MCP and intelligent automation. It's an area I'm actively studying and building in, not one I claim mastery of yet.
 
-* 📍 **Joinville, Santa Catarina, Brazil**
 * 🎓 **Bachelor's Degree in Information Systems**, Univille
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** my own venture, helping small businesses replace spreadsheets and repetitive work with tailor-made systems and automations.
 
@@ -182,7 +181,6 @@ No dia a dia, trabalho com engenharia de software e desenvolvimento full stack: 
 
 Atualmente estou expandindo minha atuação em **Engenharia de IA**: integrações com LLMs, RAG, agentes, MCP e automação inteligente. É uma área em que estudo e construo ativamente, e não uma em que me coloco como especialista.
 
-* 📍 **Joinville, Santa Catarina, Brasil**
 * 🎓 **Bacharelado em Sistemas de Informação**, Univille
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** minha própria iniciativa, ajudando pequenos empreendedores a largar a planilha e o trabalho repetitivo com sistemas sob medida e automações.
 
