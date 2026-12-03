@@ -50,6 +50,7 @@ My day-to-day work is software engineering and full stack development: APIs, web
 I'm currently expanding into **AI Engineering**: LLM integrations, RAG, agents, MCP and intelligent automation. It's an area I'm actively studying and building in, not one I claim mastery of yet.
 
 * 🎓 **Bachelor's Degree in Information Systems**, Univille
+* 🌎 **Advanced English**, with experience in enterprise meetings
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** my own venture, helping small businesses replace spreadsheets and repetitive work with tailor-made systems and automations.
 
 ### 🎯 Core Areas
@@ -140,6 +141,7 @@ A technical ecosystem I work with, not a ranking of proficiency.
 
 * 🎓 **Bachelor's Degree in Information Systems**, University of the Region of Joinville (**Univille**)
 * 📜 **Claude Code 101**, Anthropic Academy · [Verify certificate](https://verify.skilljar.com/c/uipi5mauu5un)
+* 🗣️ **English:** certification from **SESC**; currently studying on **Preply**
 
 ---
 
@@ -182,6 +184,7 @@ No dia a dia, trabalho com engenharia de software e desenvolvimento full stack: 
 Atualmente estou expandindo minha atuação em **Engenharia de IA**: integrações com LLMs, RAG, agentes, MCP e automação inteligente. É uma área em que estudo e construo ativamente, e não uma em que me coloco como especialista.
 
 * 🎓 **Bacharelado em Sistemas de Informação**, Univille
+* 🌎 **Inglês avançado**, com experiência em reuniões enterprise
 * 🚀 **[Oberfritz](https://oberfritz.com.br):** minha própria iniciativa, ajudando pequenos empreendedores a largar a planilha e o trabalho repetitivo com sistemas sob medida e automações.
 
 ### 🎯 Áreas de Atuação
@@ -272,6 +275,7 @@ Um ecossistema com o qual trabalho, e não um ranking de proficiência.
 
 * 🎓 **Bacharelado em Sistemas de Informação**, Universidade da Região de Joinville (**Univille**)
 * 📜 **Claude Code 101**, Anthropic Academy · [Verificar certificado](https://verify.skilljar.com/c/uipi5mauu5un)
+* 🗣️ **Inglês:** certificação pelo **SESC**; atualmente em estudo na **Preply**
 
 ---
 
