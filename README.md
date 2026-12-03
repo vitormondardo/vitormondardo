@@ -1,7 +1,7 @@
 <a id="english"></a>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=240&color=0:020617,45:2563EB,100:7C3AED&text=Vitor%20Mondardo&fontColor=FFFFFF&fontSize=60&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%7C%20Cloud%2C%20DevOps%20%26%20AI%20Engineering&descSize=18&descAlignY=63" alt="Vitor Mondardo Header">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=240&color=0:020617,45:2563EB,100:7C3AED&text=Vitor%20Mondardo&fontColor=FFFFFF&fontSize=60&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%7C%20Cloud%2C%20DevOps%20and%20AI%20Engineering&descSize=18&descAlignY=63" alt="Vitor Mondardo Header">
 </p>
 
 <p align="center">
@@ -166,7 +166,7 @@ A technical ecosystem I work with, not a ranking of proficiency.
 <a id="portugues"></a>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=240&color=0:020617,45:2563EB,100:7C3AED&text=Vitor%20Mondardo&fontColor=FFFFFF&fontSize=60&fontAlignY=42&desc=Engenheiro%20de%20Software%20Full%20Stack%20%7C%20Cloud%2C%20DevOps%20%26%20Engenharia%20de%20IA&descSize=18&descAlignY=63" alt="Vitor Mondardo Header">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=240&color=0:020617,45:2563EB,100:7C3AED&text=Vitor%20Mondardo&fontColor=FFFFFF&fontSize=60&fontAlignY=42&desc=Engenheiro%20de%20Software%20Full%20Stack%20%7C%20Cloud%2C%20DevOps%20e%20Engenharia%20de%20IA&descSize=18&descAlignY=63" alt="Vitor Mondardo Header">
 </p>
 
 <p align="center">
